@@ -36,6 +36,8 @@ Let's build the Oasisverse from here.
 | `oasiscompany.org/people/ceaserzhao/article/haa-is-absurd/` | `people/article/haa-is-absurd.html` | `functions/people/ceaserzhao/article/haa-is-absurd.js` (Pages Function) |
 | `oasiscompany.org/people/ceaserzhao/article/technology-influence-taxonomy` | `people/article/technology-influence-taxonomy.html` — "Technology Influence Taxonomy" | `functions/people/ceaserzhao/article/technology-influence-taxonomy.js` (Pages Function) |
 | `oasiscompany.org/people/ceaserzhao/article/technology-influence-taxonomy/` | `people/article/technology-influence-taxonomy.html` | `functions/people/ceaserzhao/article/technology-influence-taxonomy.js` (Pages Function) |
+| `oasiscompany.org/people/ceaserzhao/article/the-world-i-imagine` | `people/article/the-world-i-imagine.html` — "The World I Imagine" | `functions/people/ceaserzhao/article/the-world-i-imagine.js` (Pages Function) |
+| `oasiscompany.org/people/ceaserzhao/article/the-world-i-imagine/` | `people/article/the-world-i-imagine.html` | `functions/people/ceaserzhao/article/the-world-i-imagine.js` (Pages Function) |
 | `oasiscompany.org/people` | `people/index.html` — People directory | `functions/people.js` (Pages Function) |
 | `oasiscompany.org/people/` | `people/index.html` | `functions/people.js` (Pages Function) |
 
